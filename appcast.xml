@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Versiones de sotol para la actualización automática (Sparkle).
+  Cada release agrega un <item> con su versión, el DMG y su firma EdDSA.
+  Si la firma no coincide, la app rechaza la actualización.
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>sotol</title>
+    <link>https://raw.githubusercontent.com/Foralitos/sotol-releases/main/appcast.xml</link>
+    <description>Actualizaciones de sotol</description>
+    <language>es</language>
+    <item>
+      <title>Versión 0.2.0</title>
+      <pubDate>Tue, 22 Dec 2026 17:29:24 -0600</pubDate>
+      <sparkle:version>202612221727</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/Foralitos/sotol-releases/releases/download/v0.2.0/Sotol-0.2.0-arm64.dmg" type="application/octet-stream" sparkle:edSignature="1FQjUnMmggPQ10Tn1O++7Xz0g2tK4A0Cdq6IrrlHas2viqi52VwAoPwHFcSn3PXCW+/A0HQ3viMSwPagqkPTBA==" length="10481187" />
+    </item>
+  </channel>
+</rss>
